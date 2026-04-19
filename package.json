@@ -1,0 +1,26 @@
+{
+  "name": "currency-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "lint": "biome check ./shared/src ./backend/src ./frontend/src",
+    "lint:fix": "biome check --write ./shared/src ./backend/src ./frontend/src",
+    "format": "biome format --write ./shared/src ./backend/src ./frontend/src",
+    "typecheck": "tsc --build"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.9",
+    "typescript": "^6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cleverbrush/currency-tracker.git"
+  },
+  "license": "ISC"
+}

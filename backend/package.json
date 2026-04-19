@@ -1,0 +1,31 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsup",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@cleverbrush/auth": "^3.0.0",
+    "@cleverbrush/di": "^3.0.0",
+    "@cleverbrush/env": "^3.0.0",
+    "@cleverbrush/knex-schema": "^3.0.0",
+    "@cleverbrush/mapper": "^3.0.0",
+    "@cleverbrush/schema": "^3.0.0",
+    "@cleverbrush/scheduler": "^3.0.0",
+    "@cleverbrush/server": "^3.0.0",
+    "@cleverbrush/server-openapi": "^3.0.0",
+    "knex": "^3.1.0",
+    "pg": "^8.13.0",
+    "shared": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.0.0",
+    "tsx": "^4.0.0"
+  }
+}
